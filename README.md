@@ -1,6 +1,7 @@
 # Konbraphat51 v2026.12.11
 24 years old. 12 years developer. 
 * Second year in master's degree program in [Graduate School of Interdisciplinary Information Studies, The University of Tokyo](https://www.iii.u-tokyo.ac.jp/)
+* Reserved seat for PhD course in [The University of Electro-Communications](https://www.uec.ac.jp/eng/)
 * B.Eng. from [Faculty of Engineering](https://www.t.u-tokyo.ac.jp/), the University of Tokyo
 * B.A. in Psychology from [National Institution for Academic Degrees and Quality Enhancement of Higher Education](https://www.niad.ac.jp/)
 * Game engineering / psychology / research
